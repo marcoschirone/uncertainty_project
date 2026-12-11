@@ -89,9 +89,10 @@ number reported in the article with the fresh output
 4. **Sensitivity analyses.** Author overlap between citing and cited papers,
    Part-specific coupling, a citation-ageing baseline for the temporal trend,
    survivorship of all 134 foundations, venues and Research Areas.
-5. **Citation function.** Table 1 rebuilt from the coding sheet on the same
-   221-paper corpus, its association with reference overlap at paper level, and
-   inter-coder reliability. These steps run once the coding files are in
+5. **Citation function.** The citation-function table (Table 3 in the article;
+   files `table1_*` in `results/tables/revision_R1/`), built from the coding
+   sheet on the same 221-paper corpus, its association with reference overlap
+   at paper level, and inter-coder reliability. These steps run once the coding files are in
    `data/manual/` (see the README there).
 
 **Coders.** In `results/coding/`, C1 is Tom Wilson, who made the original
